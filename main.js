@@ -255,13 +255,42 @@ document.addEventListener('DOMContentLoaded', () => {
   const processCards = gsap.utils.toArray('.process-card');
   const processIcons = gsap.utils.toArray('.process-icon');
   if (processFlow && processCards.length) {
+    // Dotted connector line: active icon → that card's description
+    const SVGNS = 'http://www.w3.org/2000/svg';
+    const connector = document.createElementNS(SVGNS, 'svg');
+    connector.classList.add('process-connector');
+    connector.setAttribute('aria-hidden', 'true');
+    const cLine = document.createElementNS(SVGNS, 'line');
+    connector.appendChild(cLine);
+    processFlow.appendChild(connector);
+
+    const drawConnector = (i) => {
+      const icon = processIcons[i];
+      const card = processCards[i];
+      if (!icon || !card) return;
+      const flow = processFlow.getBoundingClientRect();
+      const ir = icon.getBoundingClientRect();
+      const cr = card.getBoundingClientRect();
+      const isLeft = card.classList.contains('process-card--left');
+      const y = ir.top + ir.height / 2 - flow.top;       // straight: icon's vertical center
+      const x1 = (isLeft ? ir.left : ir.right) - flow.left;
+      const x2 = (isLeft ? cr.right : cr.left) - flow.left;  // stop at card's near edge
+      cLine.setAttribute('x1', x1);
+      cLine.setAttribute('y1', y);
+      cLine.setAttribute('x2', x2);
+      cLine.setAttribute('y2', y);
+      connector.classList.add('is-visible');
+    };
+
     const setActive = (i) => {
       processCards.forEach((c, n) => c.classList.toggle('is-active', n === i));
       processIcons.forEach((c, n) => c.classList.toggle('is-active', n === i));
+      drawConnector(i);
     };
     const clearActive = () => {
       processCards.forEach(c => c.classList.remove('is-active'));
       processIcons.forEach(c => c.classList.remove('is-active'));
+      connector.classList.remove('is-visible');
     };
 
     // Hover (or focus) a card → highlight it and its matching icon
