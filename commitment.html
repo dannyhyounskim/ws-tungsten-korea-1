@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commitment — W.S. Tungsten Korea</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="page-overlay" aria-hidden="true"></div>
+
+  <div class="nav__mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation">
+    <a href="index.html"      data-nav>Home</a>
+    <a href="business.html"   data-nav>Our Business</a>
+    <a href="commitment.html" data-nav>Commitment</a>
+    <a href="contact.html"    data-nav>Contact</a>
+    <div class="mobile-lang">
+      <a href="#" data-code="EN" class="lang-active">EN</a>
+      <a href="#" data-code="KO">KO</a>
+      <a href="#" data-code="JP">JP</a>
+    </div>
+  </div>
+
+  <header class="nav" id="mainNav" data-start="dark">
+    <div class="nav__inner container">
+      <a href="index.html" class="nav__logo" data-nav aria-label="W.S. Tungsten Korea — Home">
+        <img src="images/brand/logo-light.png" alt="W.S. Tungsten Korea" />
+      </a>
+      <nav class="nav__links" aria-label="Main navigation">
+        <a href="index.html"      data-nav>Home</a>
+        <a href="business.html"   data-nav>Our Business</a>
+        <a href="commitment.html" data-nav class="active">Commitment</a>
+        <a href="contact.html"    data-nav>Contact</a>
+      </nav>
+      <div class="lang-selector" role="navigation" aria-label="Language">
+        <button class="lang-btn" aria-expanded="false" aria-haspopup="listbox">
+          <span class="lang-text">EN</span>
+          <svg viewBox="0 0 10 6" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="lang-dropdown" role="listbox">
+          <a href="#" data-code="EN" class="lang-active">English</a>
+          <a href="#" data-code="KO">한국어</a>
+          <a href="#" data-code="JP">日本語</a>
+        </div>
+      </div>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══════════ BANNER ══════════ -->
+  <section class="page-banner" aria-label="Commitment">
+    <div class="container page-banner__content">
+      <h1 class="page-banner__title">
+        <span class="reveal-wrap"><span class="reveal-inner">Our</span></span>
+        <span class="reveal-wrap"><span class="reveal-inner">Commitment</span></span>
+      </h1>
+      <p class="page-banner__sub">Responsible mineral sourcing and sustainable practices at the core of everything we produce.</p>
+    </div>
+  </section>
+
+  <!-- ══════════ INTRO + PILLARS ══════════ -->
+  <section class="commit-intro" aria-labelledby="commit-heading">
+    <div class="container">
+      <div class="commit-intro__grid">
+
+        <div class="commit-intro__left">
+          <span class="eyebrow" data-reveal>Sustainability</span>
+          <h2 class="scroll-title" id="commit-heading" style="margin-top:16px">
+            <span class="reveal-wrap"><span class="reveal-inner">Responsible Mineral Sourcing</span></span>
+          </h2>
+          <p data-reveal>
+            W.S. Tungsten Korea is committed to responsible sourcing of tungsten and raw materials, ensuring transparency, human rights protection, and environmentally responsible production across our entire supply chain.
+          </p>          
+          <a href="contact.html" class="btn btn-primary" data-nav data-reveal data-reveal-delay="3">
+            Contact Us
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+
+          <div class="commit-preview" data-reveal aria-hidden="true">
+            <img class="commit-preview__img is-active" src="images/commitment/sourcing.png" alt="" />
+            <img class="commit-preview__img" src="images/commitment/human-rights.png" alt="" />
+            <img class="commit-preview__img" src="images/commitment/supply-chain.png" alt="" />
+            <img class="commit-preview__img" src="images/commitment/due-diligence.png" alt="" />
+          </div>
+        </div>
+
+        <div class="commit-pillars">
+          <div class="pillar" data-reveal>
+            <span class="pillar__num">01</span>
+            <div>
+              <h3>Responsible Sourcing</h3>
+              <p>Ensure ethical and conflict-free mineral procurement aligned with international standards. We strictly avoid sourcing minerals that directly or indirectly finance armed groups and implement responsible procurement practices across all tungsten raw materials. Our sourcing policy follows globally recognized frameworks including OECD Due Diligence Guidance for Responsible Supply Chains of Minerals</p>
+            </div>
+          </div>
+          <div class="pillar" data-reveal data-reveal-delay="1">
+            <span class="pillar__num">02</span>
+            <div>
+              <h3>Human Rights &amp; Compliance</h3>
+              <p>Respect human rights across the entire supply chain.
+W.S. Tungsten Korea is committed to protecting internationally recognized human rights and ensuring that our operations and suppliers do not contribute to human rights abuses.
+We work with suppliers who share our commitment to ethical labor practices and responsible operations.</p>
+            </div>
+          </div>
+          <div class="pillar" data-reveal data-reveal-delay="2">
+            <span class="pillar__num">03</span>
+            <div>
+              <h3>Supply Chain Transparency</h3>
+              <p>Enhance traceability and transparency of raw material origin.
+We require suppliers to disclose material origin and maintain records of procurement and supplier information to ensure full traceability.
+Regular risk assessments are conducted to identify and mitigate potential supply chain risks.</p>
+            </div>
+          </div>
+          <div class="pillar" data-reveal data-reveal-delay="3">
+            <span class="pillar__num">04</span>
+            <div>
+              <h3>Due Diligence &amp; Industry Engagement</h3>
+              <p>Continuous monitoring and industry collaboration.
+We implement a structured due diligence framework including risk identification, supplier verification, and corrective action processes.
+W.S. Tungsten Korea supports initiatives such as Responsible Minerals Initiative (RMI) and Responsible Minerals Assurance Process (RMAP).</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ POLICY DOCUMENT ══════════ -->
+  <section class="policy-banner" aria-labelledby="policy-heading">
+    <div class="container">
+
+      <div class="policy-banner__header" data-reveal>
+        <span class="eyebrow">Our Policy</span>
+        <h2 class="policy-banner__title scroll-title" id="policy-heading" style="margin-top:18px">
+          <span class="reveal-wrap"><span class="reveal-inner">Responsible Mineral Sourcing Policy</span></span>
+        </h2>
+        <p class="policy-banner__intro" data-reveal>W.S. Tungsten Korea is committed to continuous improvement, responsible sourcing, and transparent communication with stakeholders across the global tungsten supply chain.</p>
+      </div>
+
+      <div class="policy-banner__doc">
+
+        <article class="policy-item" data-reveal>
+          <span class="policy-item__num">01</span>
+          <div class="policy-item__content">
+            <h3 class="policy-item__title">Commitment</h3>
+            <p>W.S. Tungsten Korea is committed to responsible sourcing of minerals, particularly tungsten (W), ensuring that our procurement practices do not contribute to human rights abuses, conflict, or environmental harm.</p>
+            <p>We align our practices with internationally recognized standards, including the OECD Due Diligence Guidance for Responsible Supply Chains of Minerals from Conflict-Affected and High-Risk Areas.</p>
+          </div>
+        </article>
+
+        <article class="policy-item" data-reveal>
+          <span class="policy-item__num">02</span>
+          <div class="policy-item__content">
+            <h3 class="policy-item__title">Scope</h3>
+            <p>This policy applies to all employees, suppliers, contractors, and business partners involved in the sourcing, procurement, and handling of raw materials used in our ferro-tungsten (Fe-W) production.</p>
+          </div>
+        </article>
+
+        <article class="policy-item" data-reveal>
+          <span class="policy-item__num">03</span>
+          <div class="policy-item__content">
+            <h3 class="policy-item__title">Our Principles</h3>
+            <p>We commit to:</p>
+            <ol class="policy-list">
+              <li>Avoid sourcing minerals that directly or indirectly finance armed groups.</li>
+              <li>Respect human rights in accordance with international standards.</li>
+              <li>Promote transparency and traceability in our supply chain.</li>
+              <li>Engage with suppliers to ensure responsible sourcing practices.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="policy-item" data-reveal>
+          <span class="policy-item__num">04</span>
+          <div class="policy-item__content">
+            <h3 class="policy-item__title">Due Diligence Framework</h3>
+            <p>W.S. Tungsten Korea implements due diligence measures as follows:</p>
+            <ol class="policy-list">
+              <li>Identify and assess risks in the supply chain.</li>
+              <li>Require suppliers to disclose the origin of materials.</li>
+              <li>Maintain records of procurement and supplier information.</li>
+              <li>Conduct periodic risk assessments.</li>
+              <li>Take corrective actions when risks are identified.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="policy-item" data-reveal>
+          <span class="policy-item__num">05</span>
+          <div class="policy-item__content">
+            <h3 class="policy-item__title">Supplier Requirements</h3>
+            <p>All suppliers must:</p>
+            <ol class="policy-list">
+              <li>Comply with this policy.</li>
+              <li>Provide accurate information on material origin.</li>
+              <li>Cooperate with due diligence requests.</li>
+              <li>Support responsible sourcing initiatives.</li>
+              <li>Failure to comply may result in corrective action or termination of the business relationship.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="policy-item" data-reveal>
+          <span class="policy-item__num">06</span>
+          <div class="policy-item__content">
+            <h3 class="policy-item__title">Industry Engagement</h3>
+            <p>We support industry initiatives such as the Responsible Minerals Initiative (RMI) and encourage participation in the Responsible Minerals Assurance Process (RMAP).</p>
+          </div>
+        </article>
+
+        <article class="policy-item" data-reveal>
+          <span class="policy-item__num">07</span>
+          <div class="policy-item__content">
+            <h3 class="policy-item__title">Transparency &amp; Disclosure</h3>
+            <p>This policy is publicly available on our website. We are committed to continuous improvement and transparent communication with stakeholders regarding our sourcing practices.</p>
+          </div>
+        </article>
+
+        <article class="policy-item" data-reveal>
+          <span class="policy-item__num">08</span>
+          <div class="policy-item__content">
+            <h3 class="policy-item__title">Contact</h3>
+            <p>For inquiries regarding this policy:<br>Email: <a href="mailto:info@wstk.k">info@wstk.k</a></p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo" data-nav>WSTK</a>
+        <p>Korea's only ferro tungsten smelter — delivering secure, high-purity FeW to the world's most demanding industries.</p>
+      </div>
+      <div class="footer__col">
+        <h5>Pages</h5>
+        <a href="index.html"      data-nav>Home</a>
+        <a href="business.html"   data-nav>Our Business</a>
+        <a href="commitment.html" data-nav>Commitment</a>
+        <a href="contact.html"    data-nav>Contact</a>
+      </div>
+      <div class="footer__col">
+        <h5>Contact</h5>
+        <a href="mailto:info@wstk.kr">info@wstk.kr</a>
+        <a href="tel:+8205470536001">+82 054-705-3601</a>
+        <a href="contact.html" data-nav>Send Inquiry</a>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>&copy; 2026 W.S. Tungsten Korea (WSTK). All rights reserved.</p>
+      <div class="footer__legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script>gsap.registerPlugin(ScrollTrigger);</script>
+  <script src="main.js"></script>
+</body>
+</html>
